@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+            background-color: black;
+            font-family: sans-serif;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            height: 25rem;
+            width: 30rem;
+            background-color: #3a3a3a;
+            border-radius: 8px ;
+              display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .mbox{
+            padding: 25px 10px;  
+            color: white;
+             height: 21rem;
+            width: 24rem;
+            background-color: #313131;
+            border-radius: 8px ;
+        }
+        .mbox h2{
+            font-size: 20px;
+            text-align: center;
+            padding-bottom: 30px;
+        }
+        input{
+            padding: 10px 10px;
+            margin: 10px 0;
+            background-color: #404040;
+            border: none;
+            width: 90%;
+        }
+        button{
+            padding: 15px 10px;
+            margin: 10px 0;
+            background-color: royalblue;
+            color: white;
+            font-size: 20px;
+            width: 85%;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <form action="">
+        <div class="box">
+            <div class="mbox">
+                <h2>Email And Password Validator</h2>
+                <label for="email" >Email:</label>
+                <br>
+                <input type="email" id="email" placeholder="Emter your mail here" >
+                <div class="emailError"></div>
+
+                <label for="email">Password:</label>
+                <br>
+                <input type="password" id="password" placeholder="Emter your mail here">
+                <div class="passError"></div>
+                <button type="submit">Validate</button>
+            </div>
+        </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
